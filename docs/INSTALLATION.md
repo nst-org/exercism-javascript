@@ -101,12 +101,9 @@ Take a look at [pnpm](https://pnpm.io/), which ensures only one copy of each pac
 > **But what is corepack and why does this work?**
 >
 > You don't need this information to complete the JavaScript track, but if you're eager to understand what just happened, the following paragraphs are for you:
+> This works because `corepack` is a tool that comes bundled with Node.js. It reads the `package.json` file in each assignment folder and checks the `packageManager` field to identify the required package manager, which is `pnpm`. If necessary, Corepack will download or update the required version of `pnpm`.
 >
-> This works because `corepack` is a tool that comes bundled with Node.js, which has been installed per the steps above.
-> It can install the package manager `pnpm`. It configures the system
-> The `corepack` command looks for a `package.json` file, which is present in _each_ assignment folder.
-> It then checks `packageManager` which matches `pnpm`, so it may continue. If necessary it will upgrade `pnpm` first.
-> This file also lists the `"dependencies"` above, which are then downloaded by `pnpm` and placed into a local cache.
+> The `package.json` file also lists the dependencies needed for the assignment. These dependencies are downloaded by `pnpm` and stored in a local cache.
 >
 > The scripts in the `package.json` use the binaries from the local cache, and it's these scripts that are used to run the tests, as listed in the `exercise` description.
 
