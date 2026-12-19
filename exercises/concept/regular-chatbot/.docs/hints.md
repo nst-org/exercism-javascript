@@ -7,7 +7,7 @@
 
 ## 2. Remove Encrypted Emojis
 
-- In this case we must use the [RexExp][mdn-regular-expressions] constructor to build our regular expression.
+- In this case we must use the [RegExp][mdn-regular-expressions] constructor to build our regular expression.
 - Thanks to the common encryption of each emoji, we can use `[0-9]` to search for any digit after the `emoji`word.
 - The character `+` matches one or more consecutive items.
 - Use the [split()][mdn-regex-split] method alongside the regex for each emoji to get rid of all encryption.
