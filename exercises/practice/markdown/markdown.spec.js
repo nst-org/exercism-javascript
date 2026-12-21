@@ -72,7 +72,7 @@ describe('Markdown', () => {
     expect(actual).toEqual(expected);
   });
 
-  xtest('with h7 header level', () => {
+  xtest('seven # symbols are not a heading level', () => {
     const markdown = '####### This will not be an h7';
     const expected = '<p>####### This will not be an h7</p>';
     const actual = parse(markdown);
