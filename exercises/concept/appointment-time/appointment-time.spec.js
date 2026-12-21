@@ -70,7 +70,7 @@ describe('getAppointmentTimestamp', () => {
   });
 });
 
-describe('getAppointment', () => {
+describe('getAppointmentDetails', () => {
   test('extracts appointment details', () => {
     expect(getAppointmentDetails('2022-04-24T08:15:00.000')).toStrictEqual({
       year: 2022,
