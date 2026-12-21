@@ -93,7 +93,7 @@ There are a couple of things you should keep in mind when working with `forEach`
   To avoid these kinds of issues, never modify the underlying array in the callback.
 - The return value of the `forEach` method itself is `undefined`.
   Because of that, you cannot chain any other array methods at the end.
-- If you need to optimize your code for performance, you should consider using `for` or `for...of` instead as both are around three times faster.
+- If you need to optimize your code for performance, benchmark `for`, `for...of`, and `forEach` with your data and JavaScript runtime. The fastest option depends on the workload, runtime, and environment.
 
 [concept-array-transformations]: /tracks/javascript/concepts/array-transformations
 [concept-for-loops]: /tracks/javascript/concepts/for-loops
