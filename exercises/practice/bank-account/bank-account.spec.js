@@ -15,7 +15,7 @@ describe('Bank Account', () => {
     expect(account.balance).toEqual(100);
   });
 
-  xtest('Multiple deposits"', () => {
+  xtest('Multiple deposits', () => {
     const account = new BankAccount();
     account.open();
     account.deposit(100);
